@@ -20,7 +20,7 @@ purexsdk.init('https://myurl.io', 'your_access_key');
 
 ## Methods
 
-### listBaseAssetsProposal(proposed_assets_arr)
+### listBaseAssetsProposal(proposed_assets_arr) - ONLY AVAILABLE FOR VALIDATOR NODE(S)
 
 This method is used to propose a list of base assets.
 
@@ -82,7 +82,7 @@ This method is used to get the list of pairs.
 let response = await purexsdk.getPairs();
 ```
 
-### listPairsProposal(proposed_pairs_arr)
+### listPairsProposal(proposed_pairs_arr) -  ONLY AVAILABLE FOR VALIDATOR NODE(S)
 
 This method is used to propose a list of pairs.
 
@@ -140,7 +140,7 @@ This method is used to get the list of proposed pairs.
 let response = await purexsdk.getPairsProposal();
 ```
 
-### voteForBaseAssetsProposal(hash, vote)
+### voteForBaseAssetsProposal(hash, vote) -  ONLY AVAILABLE FOR VALIDATOR NODE(S)
 
 This method is used to vote for a base assets proposal.
 
@@ -148,7 +148,7 @@ This method is used to vote for a base assets proposal.
 let response = await purexsdk.voteForBaseAssetsProposal('proposal_hash', true);
 ```
 
-### voteForPairsProposal(hash, vote)
+### voteForPairsProposal(hash, vote) -  ONLY AVAILABLE FOR VALIDATOR NODE(S)
 
 This method is used to vote for a pairs proposal.
 
