@@ -1,4 +1,4 @@
-Introducing Pure-X, the future of decentralized crypto trading. Built on the cutting-edge Prove-Of-Stake blockchain, Pure-X represents a paradigm shift in the world of digital asset exchange, offering a seamless and secure trading experience that's free from the constraints of traditional centralized systems.
+Introducing Pure-X (pronounced as PureDEX), the future of decentralized crypto trading. Built on the cutting-edge Prove-Of-Stake blockchain, Pure-X represents a paradigm shift in the world of digital asset exchange, offering a seamless and secure trading experience that's free from the constraints of traditional centralized systems.
 
 **Decentralization at Its Core**: Pure-X is not just another exchange; it's a revolution. By running on its own blockchain and allowing all users to run their own nodes, Pure-X ensures that no central administration controls the platform. This means that the power is in your hands, and the decisions are made by the community.
 
