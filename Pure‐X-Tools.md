@@ -79,7 +79,7 @@ swarm publicKey: [swarm pk, equal to PureDEX address]
 To retrieve the keys of an existing wallet, use the `MNEMONIC` environment variable:
 
 ```bash
-MNEMONIC='plate entry champion fire grass clog riot odor pottery aware ritual base' ./wallet_gen
+MNEMONIC='[12 words]' ./wallet_gen
 ```
 
 **Output:** Same as generating a new wallet.
