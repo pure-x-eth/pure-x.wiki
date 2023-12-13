@@ -1,5 +1,5 @@
 1. to run on OSX in regtest mode:
-````
+```
 open -n /Applications/Electrum.app --args --regtest
 ```
 
